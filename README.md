@@ -92,3 +92,8 @@ RTX 5060 Ti 16GB, seed 1 에서의 결과입니다. 다른 GPU · 다른 PC 에�
 제품과 교육 안내는 https://pinklab.art/pendulum/ 에 있습니다.
 
 © PinkLAB. 이 저장소의 코드와 모델은 강좌를 따라 하는 용도로 공개합니다.
+
+## 라이선스
+
+- 코드(파이썬 · 셸 스크립트 · 설정 파일): MIT 라이선스 — [LICENSE](LICENSE)
+- 펜듈럼 3D 모델(`*.usd`, `model/` 폴더): CC BY-NC 4.0 — [LICENSE-MODEL](LICENSE-MODEL). 학습 · 연구 등 비상업 목적으로 자유롭게 쓸 수 있고, 상업적 이용은 핑크랩의 사전 허락이 필요합니다.

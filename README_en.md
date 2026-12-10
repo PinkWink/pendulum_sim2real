@@ -92,3 +92,8 @@ Results on an RTX 5060 Ti 16GB with seed 1. They may differ on other GPUs or PCs
 Product and training information: https://pinklab.art/pendulum/?lang=en
 
 © PinkLAB. The code and model in this repository are published for following the course.
+
+## License
+
+- Code (Python, shell scripts, configuration files): MIT License — [LICENSE](LICENSE)
+- Pendulum 3D model (`*.usd`, `model/` directories): CC BY-NC 4.0 — [LICENSE-MODEL](LICENSE-MODEL). Free to use for learning, research and other non-commercial purposes; commercial use requires prior permission from PinkLAB.
