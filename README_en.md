@@ -12,7 +12,7 @@ You train a policy that swings up and balances one pendulum in Isaac Lab, watch 
 
 | Folder | Contents | Episodes |
 |---|---|---|
-| `en/pendulum_rl` | First training: fill in the reward, train, evaluate | 1 – 3 |
+| `en/pendulum_rl` | First training: fill in the reward, train, evaluate | 1 – 2 |
 | `en/pendulum_sim2real` | Sim-to-Real: overlaying records, measuring friction and delay, sensor and ranges, ONNX export | 3 – 5 |
 | `ko/…` | The same code in Korean (only comments and printed text differ) | |
 
