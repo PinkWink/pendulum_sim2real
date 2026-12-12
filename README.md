@@ -97,6 +97,18 @@ cd ~/PinkLAB/IsaacLab
 ./isaaclab.sh -p ~/PinkLAB/pendulum_rl/real/run_on_real.py             # 빨간 진자에 올려 봄
 ```
 
+## 편별 따라 하기
+
+영상에서 입력하는 명령을 편마다 순서대로 모았습니다. 복사해서 붙여 넣으면 됩니다.
+
+| 편 | 내용 | 명령 |
+|---|---|---|
+| 1편 | 강화학습은 무엇을 배우나 · 설치와 확인 | [guide/ko/ep1.md](guide/ko/ep1.md) |
+| 2편 | 보상을 채우고 학습 · 정책 고르기 | [guide/ko/ep2.md](guide/ko/ep2.md) |
+| 3편 | Reality Gap · 기록 겹쳐 보기 · 지연 | [guide/ko/ep3.md](guide/ko/ep3.md) |
+| 4편 | 놓아 보기 · 밀어 보기로 값 재기 | [guide/ko/ep4.md](guide/ko/ep4.md) |
+| 5편 | 센서와 Domain Randomization · ONNX | [guide/ko/ep5.md](guide/ko/ep5.md) |
+
 ## 강좌에서 나온 숫자
 
 RTX 5060 Ti 16GB, seed 1 에서의 결과입니다. 다른 GPU · 다른 PC 에서는 달라질 수 있습니다.

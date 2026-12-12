@@ -97,6 +97,18 @@ cd ~/PinkLAB/IsaacLab
 ./isaaclab.sh -p ~/PinkLAB/pendulum_rl/real/run_on_real.py             # run on the red pendulum
 ```
 
+## Follow along by episode
+
+The commands typed in each episode, in order. Copy and paste.
+
+| Episode | Contents | Commands |
+|---|---|---|
+| 1 | What RL learns · install and check | [guide/en/ep1.md](guide/en/ep1.md) |
+| 2 | Fill in the reward and train · choosing a policy | [guide/en/ep2.md](guide/en/ep2.md) |
+| 3 | Reality Gap · overlaying records · delay | [guide/en/ep3.md](guide/en/ep3.md) |
+| 4 | Measuring by releasing and pushing | [guide/en/ep4.md](guide/en/ep4.md) |
+| 5 | Sensor and Domain Randomization · ONNX | [guide/en/ep5.md](guide/en/ep5.md) |
+
 ## Numbers from the course
 
 Results on an RTX 5060 Ti 16GB with seed 1. They may differ on other GPUs or PCs.
